@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML Tables and Lists</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #891537;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+ 
+  <h1>Tables and Lists</h1>
+ 
+  <h2>My Weekly Timetable</h2>
+  <table>
+    <caption>Sample Timetable</caption>
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Subject</th>
+        <th>Time</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Monday</td>
+        <td>Cyber security</td>
+        <td>09:00 - 11:00</td>
+      </tr>
+      <tr>
+        <td>Tuesday</td>
+        <td>Programming</td>
+        <td>12:00 - 14:00</td>
+      </tr>
+      <tr>
+        <td>Wednesday</td>
+        <td>Cyber Lab</td>
+        <td>14:00 - 16:00</td>
+      </tr>
+      <tr>
+        <td colspan="3">Thursday and Friday: Self Study</td>
+      </tr>
+    </tbody>
+  </table>
+ 
+  <h2>My Hobbies (Unordered List)</h2>
+  <ul>
+    <li>Reading</li>
+    <li>Cricket</li>
+    <li>Programming
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+      </ul>
+    </li>
+  </ul>
+ 
+  <h2>Steps to Create a Web Page (Ordered List)</h2>
+  <ol>
+    <li>Open Visual Studio Code.</li>
+    <li>Create a new file with the .html extension.</li>
+    <li>Write the HTML code and save the file.</li>
+    <li>Open the file in a web browser.</li>
+  </ol>
+ 
+  <h2>Letter-Style Ordered List</h2>
+  <ol type="A">
+    <li>Headings</li>
+    <li>Paragraphs</li>
+    <li>Tables</li>
+  </ol>
+ 
+  <h2>Key Terms (Description List)</h2>
+  <dl>
+    <dt>HTML</dt>
+    <dd>The language used to create the structure of a web page.</dd>
+    <dt>Browser</dt>
+    <dd>A program that displays web pages, such as Chrome or Edge.</dd>
+  </dl>
+ 
+</body>
+</html>

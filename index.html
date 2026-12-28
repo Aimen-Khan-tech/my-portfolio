@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Learning Profile</title>
+
+    <!-- CSS Styling -->
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkgreen;
+        }
+
+        section {
+            background-color: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .highlight {
+            background-color: lightyellow;
+            padding: 10px;
+            border-left: 5px solid orange;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Step 4: Main Heading -->
+    <h1>Student Learning Profile</h1>
+
+    <p style="text-align: center;">
+        Welcome to my Student Learning Profile webpage.
+    </p>
+
+
+    <!-- Step 5: About Me Section -->
+    <section>
+
+        <h2>About Me</h2>
+
+        <p>Hello! My name is Aimen Zeeshan.</p>
+
+        <p>
+            I am a student who enjoys learning new skills
+            and exploring technology.
+        </p>
+
+        <p>
+            My goal is to improve my knowledge of
+            web development and programming.
+        </p>
+
+    </section>
+
+
+    <!-- Step 6: Learning Interests -->
+    <section>
+
+        <h2>My Learning Interests</h2>
+
+        <h3>My Favourite Subjects</h3>
+
+        <ul>
+            <li>Web Development</li>
+            <li>Computer Science</li>
+            <li>Graphic Designing</li>
+            <li>Programming</li>
+        </ul>
+
+        <h3>My Learning Goals</h3>
+
+        <ol>
+            <li>Learn HTML</li>
+            <li>Learn CSS</li>
+            <li>Learn JavaScript</li>
+            <li>Create my own website</li>
+        </ol>
+
+    </section>
+
+
+    <!-- Step 7: Weekly Study Timetable -->
+    <section>
+
+        <h2>My Weekly Study Timetable</h2>
+
+        <table>
+
+            <tr>
+                <th>Day</th>
+                <th>Subject</th>
+                <th>Study Time</th>
+            </tr>
+
+            <tr>
+                <td>Monday</td>
+                <td>HTML</td>
+                <td>9:00 AM - 10:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Tuesday</td>
+                <td>CSS</td>
+                <td>10:00 AM - 11:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Wednesday</td>
+                <td>JavaScript</td>
+                <td>11:00 AM - 12:00 PM</td>
+            </tr>
+
+            <tr>
+                <td>Thursday</td>
+                <td>Computer Science</td>
+                <td>9:00 AM - 10:00 AM</td>
+            </tr>
+
+            <tr>
+                <td>Friday</td>
+                <td>Web Development</td>
+                <td>10:00 AM - 11:00 AM</td>
+            </tr>
+
+        </table>
+
+    </section>
+
+
+    <!-- Step 8: Highlight Important Information -->
+    <section>
+
+        <h2>Important Information</h2>
+
+        <p class="highlight">
+            My goal is to become a skilled web developer.
+            I will practise HTML and CSS every day to
+            improve my knowledge and skills.
+        </p>
+
+    </section>
+    !-- Step 9: Student Registration Form -->
+
+<section>
+
+    <h2>Student Registration Form</h2>
+
+    <form>
+
+        <!-- Full Name -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your full name" required>
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email" required>
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password"
+               placeholder="Enter your password" required>
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label><br>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <!-- Course Selection -->
+        <label for="course">Select Your Course:</label><br>
+
+        <select id="course" name="course">
+            <option value="">Choose a Course</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+            <option value="Computer Science">Computer Science</option>
+        </select>
+
+        <br><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label><br>
+
+        <textarea id="address" name="address"
+                  rows="4" cols="30"
+                  placeholder="Enter your address"></textarea>
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register">
+
+        <!-- Reset Button -->
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</section>
+    <h3>An SVG Graphic</h3>
+  <svg width="300" height="180">
+    <rect width="300" height="180" fill="skyblue" />
+    <circle cx="240" cy="40" r="25" fill="gold" />
+    <rect x="80" y="90" width="100" height="70" fill="sandybrown" />
+    <polygon points="70,90 130,40 190,90" fill="firebrick" />
+    <rect x="115" y="120" width="30" height="40" fill="saddlebrown" />
+    <line x1="0" y1="165" x2="300" y2="165" stroke="green" stroke-width="10" />
+    <text x="10" y="25" font-size="16" fill="black">My Home</text>
+  </svg>
+   <h2>My Media</h2>
+  <h3>Audio</h3>
+  <audio controls>
+    <source src="media/sound.mpeg" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+ 
+  <h3>Video</h3>
+  <video width="400" controls>
+    <source src="media/video.mp4" type="video/mp4">
+    
+    Your browser does not support the video element.
+  </video>
